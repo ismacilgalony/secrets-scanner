@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: ismailgalony/secrets-scanner@main
+      - uses: ismacilgalony/secrets-scanner@main
 ```
 
 It scans only the new commits, marks the lines it finds, and fails the check.
@@ -36,7 +36,7 @@ It scans only the new commits, marks the lines it finds, and fails the check.
 Requires Python 3.11 or later and Git.
 
 ```sh
-pip install git+https://github.com/ismailgalony/secrets-scanner
+pip install git+https://github.com/ismacilgalony/secrets-scanner
 ```
 
 | Command | What it scans |
