@@ -1,0 +1,13 @@
+name: Secrets Scanner
+description: Finds API keys, passwords and other secrets in new commits
+branding:
+  icon: shield
+  color: green
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}
+        PYTHONDONTWRITEBYTECODE: "1"
+      run: python3 -P -m secrets_scanner action
