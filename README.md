@@ -2,6 +2,8 @@
 
 Finds API keys, passwords and other secrets in files and Git history before someone else does. It runs on the command line or as a GitHub Action, and has no dependencies besides Python and Git.
 
+**Project history:** The commits here date from December 2026, but I started this project well before that. I have maintained all of its files since I started it.
+
 ```text
 config.py:12 (commit 4f1c9a02be)
   AWS access key: AKIA********  [aws-access-key]
